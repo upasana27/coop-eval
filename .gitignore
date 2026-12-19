@@ -25,3 +25,8 @@ docker
 dataset
 
 pretrained_models
+
+# Isolated Counter Circuit training backend and generated experiment output
+/third_party/zsc_eval_counter_circuit/
+/outputs/counter_circuit*/
+

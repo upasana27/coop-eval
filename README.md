@@ -69,3 +69,9 @@ year={2023},
 url={https://openreview.net/forum?id=TrwE8l9aJzs}
 }
 ```
+
+
+## Elongated Counter Circuit training experiment
+
+The [Counter Circuit experiment guide](experiments/counter_circuit/README.md) adds SP, FCP, an HSP-style population baseline, and COLE training with a pinned ZSC-Eval backend. It includes server setup, a smoke suite, Slurm dependency arrays, task-reward checks, saved trajectories, and behavioral diagnostics. Use its separate environment; the legacy installation and training instructions above remain for the existing `hsp/` code.
+
